@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_host.xml
+    Root layout for MainActivity.
+    Contains both screens; MainActivity toggles visibility between them.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Join screen (activity_main.xml = test.xml redesign) -->
+    <include
+        android:id="@+id/join_screen"
+        layout="@layout/activity_main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="visible" />
+
+    <!-- In-call screen (activity_in_call.xml) -->
+    <include
+        android:id="@+id/in_call_screen"
+        layout="@layout/activity_in_call"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+
+</FrameLayout>

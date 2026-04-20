@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="12dp">
+
+    <FrameLayout
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:clipToOutline="true"
+        android:outlineProvider="background"
+        android:background="@drawable/rounded_pip_transparent">
+
+        <!-- Avatar circle — shown when video is off -->
+        <View
+            android:id="@+id/thumb_circle"
+            android:layout_width="56dp"
+            android:layout_gravity="center"
+            android:layout_height="56dp"
+            android:background="@drawable/circular_bg" />
+
+        <TextView
+            android:id="@+id/thumb_initials"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!--
+            RoundedRemoteThumbView replaces SurfaceViewRenderer.
+            TextureView-based so it stays in the normal View pipeline —
+            clipToOutline on the parent FrameLayout actually clips it.
+            setZOrderOnTop() is not called so it doesn't punch through.
+        -->
+        <com.hci.android.rollingthunder.ui.aavrtivideovcall.RoundedRemoteThumbView
+            android:id="@+id/thumb_video"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:visibility="gone" />
+
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/thumb_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="#CCCCCC"
+        android:textSize="12sp"
+        android:maxLines="1"
+        android:ellipsize="end" />
+
+</LinearLayout>

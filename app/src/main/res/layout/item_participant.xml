@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hci.android.rollingthunder.ui.aavrtivideovcall.RoundedFrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="120dp"
+    android:layout_height="match_parent"
+    app:cornerRadius="12dp">
+
+    <org.webrtc.SurfaceViewRenderer
+        android:id="@+id/participant_video"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#282c35" />
+
+    <TextView
+        android:id="@+id/participant_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|start"
+        android:layout_margin="8dp"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="4dp"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:background="#80000000"
+        android:maxLines="1"
+        android:ellipsize="end" />
+
+</com.hci.android.rollingthunder.ui.aavrtivideovcall.RoundedFrameLayout>

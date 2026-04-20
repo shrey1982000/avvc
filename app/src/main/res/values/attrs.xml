@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Styleable for RoundedFrameLayout.
+        Merge this <declare-styleable> block into your existing res/values/attrs.xml.
+        If you don't have an attrs.xml yet, drop this file as-is into res/values/.
+    -->
+    <declare-styleable name="RoundedFrameLayout">
+        <!-- Corner radius applied to all four corners of the clipping path. -->
+        <attr name="cornerRadius" format="dimension" />
+    </declare-styleable>
+</resources>
